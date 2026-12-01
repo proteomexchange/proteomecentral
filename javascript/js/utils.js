@@ -22,6 +22,16 @@ function pc_addRecentItem(type,item) {
     localStorage.setItem("Recent_"+type, JSON.stringify(recent_items));
 }
 
+function pc_getSetting(setting) {
+    if (!localStorage["Setting_"+setting])
+        return null;
+    return localStorage.getItem("Setting_"+setting);
+}
+
+function pc_setSetting(setting,value) {
+    localStorage.setItem("Setting_"+setting, value);
+}
+
 function pc_displaySpecialWarning(message=null) {
     if (!message) return;
 

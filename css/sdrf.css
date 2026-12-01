@@ -1,0 +1,121 @@
+#sdrf-status {
+    font-size: large;
+    background: #adf;
+    border-radius: 10px;
+    padding: 10px 20px;
+    margin: 0px 20px;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 8px;
+}
+#sdrf-status.ok    { background: #ada; }
+#sdrf-status.warn  { background: #ec1; }
+#sdrf-status.error { background: #fb9; }
+
+#sdrf_loadtitle {
+    display: inline-block;
+    margin-left: 20px;
+    margin-right: 150px;
+    padding: 5px 20px;
+    background: #2c99ce;
+    color: #fff;
+    border-bottom: 0px none;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    font-size: large;
+    font-weight: bold;
+}
+
+.sdrf_tab {
+    display: inline-block;
+    margin-left: 20px;
+    padding: 5px 20px;
+    background: #ddd;
+    color: #666;
+    border-bottom: 0px none;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    font-size: large;
+}
+
+.sdrf_input {
+    background: #ddd;
+    color: #000;
+    font-weight: bold;
+    border: 0;
+    border-bottom: 1px solid #999;
+}
+.sdrf_input::placeholder {
+    font-weight: initial;
+    font-style: italic;
+}
+
+#sdrf-filelist {
+    background: #fff;
+    display: grid;
+    grid-template-columns: 20px 30px 500px 100px auto auto auto;
+    column-gap: 10px;
+    row-gap: 3px;
+    width: fit-content;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    font-size: large;
+    border: 1px solid #bbb;
+    padding: 15px;
+    border-radius: 10px;
+    border-top-left-radius: 0;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 2px 8px;
+}
+#sdrf-filelist > :nth-child(7n+2) {
+    text-align: center;
+    border: 1px solid #000;
+    border-radius: 5px;
+}
+
+#sdrf-horizontal {
+    border-top: 2px dashed #999;
+    overflow: auto;
+    min-height: 50vh;
+}
+
+#sdrf-table {
+    background: #fff;
+}
+
+.stickyrowlabel {
+    position: sticky;
+    left: 0;
+}
+
+
+.sdrf_minibox {
+    background: #fff; 
+    margin-left: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #bbb;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 2px 8px;
+    display: inline-block;
+    width: 325px;
+    height: 150px;
+    overflow: auto;
+    vertical-align: top;
+    scrollbar-color: #f26722 transparent;
+    scrollbar-width: thin;
+}
+.sdrf_minibox > .head {
+    background: #eee;
+    color: #333;
+    font-weight: bold;
+    text-align: center;
+    padding: 5px 20px;
+    position: sticky;
+    top: 0;
+}
+
+
+.drophere {
+    background: #def !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-image:url("/images/download.png") !important;
+    border: 2px dashed #2c99ce !important;
+}
