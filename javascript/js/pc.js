@@ -1412,6 +1412,27 @@ function PXdataset_details(itemdata,src_url=null,preview=false) {
 		}
 	    }
 	}
+        else if (head == 'SDRF (Sample and Datafile Relationship Format)') {
+	    if (pagelink_sdrf) {
+		var link = document.createElement("a");
+		link.target = "_sdrf";
+		link.href = "SDRF.php?mode=compare&pxid="+accession;
+		link.className = 'buttontag';
+		link.style.padding = '0px 10px';
+		link.style.float = 'right';
+		link.style.fontWeight = 'initial';
+		link.title = 'View, analyze, and compare SDRF data file contents';
+		link.append("compare");
+		ele.append(link);
+	    }
+	    else {
+                var text = document.createElement("span");
+		text.className = "infotext";
+		text.append("There are no SDRF files available for this dataset");
+                ele.after(text);
+		text.after(document.createElement("br"));
+	    }
+	}
 
 	span.append(document.createElement("br"));
     }
